@@ -30,5 +30,4 @@ Focused on **Embedded Firmware**, **Wireless / BLE IoT**, **Digital RTL Design**
 
 ## Connect
 
-- **LinkedIn:** [linkedin.com/in/vu-duc-quang](www.linkedin.com/in/vu-duc-quang)
-- **GitHub:** [github.com/vuquang123](https://github.com/vuquang123)
+- **LinkedIn:** [linkedin.com/in/vu-duc-quang](www.linkedin.com/in/vu-duc-quang](https://github.com/vuquang123)
